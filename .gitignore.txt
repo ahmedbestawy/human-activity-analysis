@@ -1,0 +1,8 @@
+# Ignore the raw data folder
+UCI HAR Dataset/
+UCI_HAR_Dataset/
+
+# Ignore history and workspace files
+.Rhistory
+.RData
+.Ruserdata
